@@ -18,3 +18,5 @@ build/
 cdk.out/
 .DS_Store
 .vscode/settings.json
+setup.sh
+*.zip

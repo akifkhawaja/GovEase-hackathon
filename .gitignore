@@ -20,3 +20,4 @@ cdk.out/
 .vscode/settings.json
 setup.sh
 *.zip
+web-ui/web_config.json
